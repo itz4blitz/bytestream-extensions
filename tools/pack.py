@@ -124,7 +124,7 @@ def load_records() -> list[dict]:
 
 def catalog_text(entries: list[dict]) -> str:
     document = {
-        "id": "gunmetal.extensions",
+        "id": "bytestream.extensions",
         "version": "1",
         "extensions": entries,
     }
@@ -140,7 +140,7 @@ def pack(entries: list[dict]) -> None:
     for entry in entries:
         extension_id = entry["id"]
         package = {
-            "interface": "gunmetal.extensions/1",
+            "interface": "bytestream.extensions/1",
             "id": extension_id,
             "record": entry,
         }

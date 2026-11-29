@@ -22,7 +22,7 @@ cp records/TEMPLATE.json records/your-id.json
 
 `slot` names the kind of job, such as `lyrics-provider` or `theme-pack`. Lower case and hyphens.
 
-`status` is `on` or `not-in-build`. Use `on` only when a Gunmetal server already does that job itself, without downloading this repository. Otherwise `not-in-build`. Neither status installs a package.
+`status` is `on` or `not-in-build`. Use `on` only when a Bytestream server already does that job itself, without downloading this repository. Otherwise `not-in-build`. Neither status installs a package.
 
 `summary` is one sentence, 200 characters at most, saying what the record is for.
 
