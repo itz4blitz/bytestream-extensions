@@ -1,6 +1,6 @@
-# Gunmetal extensions
+# Bytestream extensions
 
-This repository is the store index for Gunmetal (`gunmetal.extensions` version `1`).
+This repository is the store index for Bytestream (`bytestream.extensions` version `1`).
 
 An extension is a reviewed record: an id, a title, a version, a plane (`server` or `client`), a slot, a status (`on` or `not-in-build`), a summary, detail lines, and the grants it would ask for.
 
@@ -16,14 +16,14 @@ When the pull request merges, those files are published as the `extensions` rele
 
 A record in that release is listed in the store. Publishing it does not install it on a server.
 
-Status `on` means a Gunmetal server already does that job itself. Status `not-in-build` means the record is listed and waiting. Neither status is an install.
+Status `on` means a Bytestream server already does that job itself. Status `not-in-build` means the record is listed and waiting. Neither status is an install.
 
 Copy [`records/TEMPLATE.md`](records/TEMPLATE.md) to add one.
 
 Membership of this repository is how someone is added or removed as a reviewer.
 
-Player: <https://github.com/PremierStudio/gunmetal>
+Player: <https://github.com/itz4blitz/bytestream>
 
-Review home: <https://github.com/itz4blitz/gunmetal-extensions>
+Review home: <https://github.com/itz4blitz/bytestream-extensions>
 
-Records are licensed under the GNU AGPL v3, the same license as Gunmetal.
+Records are licensed under the GNU AGPL v3, the same license as Bytestream.
